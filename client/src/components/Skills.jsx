@@ -22,7 +22,7 @@ const skillCategories = [
   },
   {
     title: 'Tools',
-    skills: ['GitHub', 'Postman', 'Canva'],
+    skills: ['GitHub', 'Postman'],
     color: 'var(--green)',
     emoji: '🛠️',
   },

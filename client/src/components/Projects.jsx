@@ -9,6 +9,7 @@ const projects = [
     tech: ['Python', 'ChromaDB', 'Groq', 'Streamlit'],
     color: 'var(--magenta)',
     emoji: '🤖',
+    link: 'https://drive.google.com/file/d/1N89F5Iut3b_VF3SjIdGRi1zLB3d6oe6f/view?usp=drive_link',
   },
   {
     title: 'Fashion Recommendation System ',
@@ -16,6 +17,7 @@ const projects = [
     tech: ['Python', 'TensorFlow', 'OpenCV', 'ML'],
     color: 'var(--teal)',
     emoji: '👗',
+    link: 'https://drive.google.com/file/d/1MqZTg6SJWY-DIur6MRrpiL3tIQ4xyg5K/view?usp=drive_link',
   },
 
 ]
@@ -140,7 +142,9 @@ export default function Projects() {
               </div>
 
               <motion.a
-                href="#"
+                href={project.link}
+                target="_blank"
+                rel="noopener noreferrer"
                 style={{
                   display: 'inline-flex',
                   alignItems: 'center',

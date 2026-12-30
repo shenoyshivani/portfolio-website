@@ -33,10 +33,10 @@ const certifications = [
     color: 'var(--teal)',
   },
   {
-    name: 'Eureka Pitchfest 2026',
-    issuer: "Institution's Innovation Council",
+    name: 'Data Analytics Job Simulation - Deloitte Australia',
+    issuer: 'Forage',
     period: '2026',
-    link: 'https://drive.google.com/file/d/1j2AcxURgdiLpLd3lUCUZBQG2_rSMlSVw/view?usp=drive_link',
+    link: 'https://drive.google.com/file/d/17plcwxh968VmHHlODGf5KaGYheJJedgB/view?usp=drive_link',
     color: 'var(--magenta)',
   },
 ]
