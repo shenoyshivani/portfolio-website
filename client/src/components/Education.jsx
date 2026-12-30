@@ -26,13 +26,6 @@ const certifications = [
     color: 'var(--magenta)',
   },
   {
-    name: 'Simple Games Using Python',
-    issuer: 'Udemy',
-    period: 'Feb 2025',
-    link: 'https://drive.google.com/file/d/1sNJVEpaBy74FQ57jvYHeQqmS2bwPAGMa/view?usp=sharing',
-    color: 'var(--teal)',
-  },
-  {
     name: 'Data Analytics Job Simulation - Deloitte Australia',
     issuer: 'Forage',
     period: '2026',
